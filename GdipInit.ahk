@@ -1,4 +1,4 @@
-﻿#Requires AutoHotkey v1.1.0+
+﻿#Requires AutoHotkey v1.1.01+
 ;==============================================================
 ; GdipInit — GDI+ startup/shutdown helper with exit callbacks
 ;
